@@ -1,0 +1,68 @@
+﻿@page
+
+@model List<Farmacia.Models.Medicamento>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farmacia MVC</title>
+
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Farmacia Salud+</div>
+
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Medicamentos</a></li>
+                <li><a href="#">Ofertas</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <h1>Bienvenido a Farmacia Salud+</h1>
+        <p>Compra medicamentos de forma rápida y segura.</p>
+    </section>
+
+    <main class="contenedor">
+
+        <h2>Lista de Medicamentos</h2>
+
+        <div class="productos">
+
+            @foreach (var item in Model)
+            {
+                <div class="card">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/3140/3140341.png" alt="medicamento" />
+
+                    // <h3>@item.Nombre</h3> 
+
+                    <p><strong>Laboratorio:</strong> @item.Laboratorio</p>
+
+                    <p><strong>Stock:</strong> @item.Stock</p>
+
+                    <p class="precio">$@item.Precio</p>
+
+                    <button>Comprar</button>
+
+                </div>
+            }
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Farmacia Salud+ | ASP.NET Core MVC</p>
+    </footer>
+
+</body>
+</html>
