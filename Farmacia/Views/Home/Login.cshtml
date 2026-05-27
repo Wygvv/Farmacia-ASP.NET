@@ -1,0 +1,74 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet"
+          href="/css/site.css">
+
+</head>
+
+<body class="login-body">
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h1>
+                Panel Administrador
+            </h1>
+
+            <p>
+                Inicia sesión para administrar la farmacia
+            </p>
+
+            @if (ViewBag.Error != null)
+            {
+                <div class="error-login">
+
+                    @ViewBag.Error
+
+                </div>
+            }
+
+            <form method="post" action="/Home/Login">
+
+                <input type="text"
+                       name="usuario"
+                       placeholder="Usuario">
+
+                <input type="password"
+                       name="password"
+                       placeholder="Contraseña">
+
+                <button type="submit">
+
+                    Ingresar
+
+                </button>
+
+            </form>
+
+            <a href="/">
+
+                ← Volver al inicio
+
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

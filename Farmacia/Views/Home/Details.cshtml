@@ -1,0 +1,92 @@
+﻿@model Farmacia.Models.Medicamento
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>@Model.nombre</title>
+
+    <link rel="stylesheet"
+          href="/css/site.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            <h1>
+                Farmacia
+            </h1>
+
+        </div>
+
+        <nav>
+
+            <a href="/">
+                Inicio
+            </a>
+
+            <a href="/Home/Carrito">
+
+                Carrito
+            </a>
+
+        </nav>
+
+    </header>
+
+    <section class="details-container">
+
+        <div class="details-img">
+
+            <img src="@Model.imagen">
+
+        </div>
+
+        <div class="details-info">
+
+            <h1>
+                @Model.nombre
+            </h1>
+
+            <h2>
+                $@Model.precio
+            </h2>
+
+            <p>
+                @Model.descripcion
+            </p>
+
+            <h3>
+
+                Stock disponible:
+                @Model.stock
+
+            </h3>
+
+            <a href="/Home/AgregarCarrito/@Model.id">
+
+                <button class="btn-comprar">
+
+                    Agregar al carrito
+
+                </button>
+
+            </a>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

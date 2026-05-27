@@ -1,0 +1,93 @@
+﻿@model List<Farmacia.Models.Medicamento>
+@{
+    Layout = null;
+}
+@{
+    int total = 0;
+
+    foreach (var p in Model)
+    {
+        total += p.precio;
+    }
+}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Carrito</title>
+
+    <link rel="stylesheet"
+          href="/css/site.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            <h1>
+                Carrito de Compras
+            </h1>
+
+        </div>
+
+        <nav>
+
+            <a href="/">
+                Volver tienda
+            </a>
+
+        </nav>
+
+    </header>
+
+    <section class="productos">
+
+        @foreach (var item in Model)
+        {
+            <div class="card">
+
+                <img src="@item.imagen">
+
+                <h3>@item.nombre</h3>
+
+                <p>$@item.precio</p>
+
+                <a href="/Home/EliminarCarrito/@item.id">
+
+                    <button>
+
+                        Quitar
+
+                    </button>
+
+                </a>
+
+            </div>
+        }
+        <h2>
+
+            Total: $@total
+
+        </h2>
+
+        <a href="/Home/Comprar">
+
+            <button class="btn-comprar">
+
+                Comprar
+
+            </button>
+
+        </a>
+
+    </section>
+
+</body>
+</html>

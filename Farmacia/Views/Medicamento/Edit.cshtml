@@ -1,0 +1,71 @@
+﻿@model Farmacia.Models.Medicamento
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Editar Medicamento</title>
+
+    <link rel="stylesheet"
+          href="/css/admin.css">
+
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h2>
+            Editar Medicamento
+        </h2>
+
+        <form method="post">
+
+            <input type="hidden"
+                   name="id"
+                   value="@Model.id">
+
+            <input type="text"
+                   name="nombre"
+                   value="@Model.nombre">
+
+            <input type="number"
+                   name="precio"
+                   value="@Model.precio">
+
+            <textarea name="descripcion">@Model.descripcion</textarea>
+
+            <input type="number"
+                   name="stock"
+                   value="@Model.stock">
+
+            <input type="text"
+                   name="imagen"
+                   value="@Model.imagen">
+
+            <button type="submit">
+
+                Guardar cambios
+
+            </button>
+
+            <a href="/Medicamento"
+                   class="btn-volver">
+
+                Volver al panel
+
+            </a>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

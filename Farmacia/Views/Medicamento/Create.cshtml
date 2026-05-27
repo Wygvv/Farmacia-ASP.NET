@@ -1,0 +1,69 @@
+﻿@model Farmacia.Models.Medicamento
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Agregar Medicamento</title>
+
+    <link rel="stylesheet"
+          href="/css/admin.css">
+
+</head>
+
+<body>
+
+    <section class="crud-container">
+
+        <h2>
+            Agregar Medicamento
+        </h2>
+
+        <form method="post">
+
+            <input type="text"
+                   name="nombre"
+                   placeholder="Nombre">
+
+            <input type="number"
+                   name="precio"
+                   placeholder="Precio">
+
+            <textarea name="descripcion"
+                      placeholder="Descripción">
+        </textarea>
+
+            <input type="number"
+                   name="stock"
+                   placeholder="Stock">
+
+            <input type="text"
+                   name="imagen"
+                   placeholder="URL Imagen">
+
+            <button type="submit">
+
+                Guardar
+
+            </button>
+
+            <a href="/Medicamento"
+                   class="btn-volver">
+
+                Volver al panel
+
+            </a>
+
+        </form>
+
+    </section>
+
+</body>
+</html>

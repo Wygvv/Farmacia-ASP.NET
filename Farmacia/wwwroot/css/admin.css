@@ -1,0 +1,138 @@
+﻿/* Base */
+body {
+    font-family: Arial;
+    background: #f1f5f9;
+    margin: 0;
+}
+
+/* Header - barra de navegación superior */
+header {
+    background: #0f766e;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    header a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+/* Contenedor principal del CRUD */
+.crud-container {
+    padding: 40px;
+}
+
+/* Botón para agregar medicamento */
+.btn-agregar {
+    background: #0f766e;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* Tabla de medicamentos */
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+th {
+    background: #0f766e;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+    td a {
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+        /* Editar azul, Eliminar rojo */
+        td a:first-child {
+            color: blue;
+        }
+
+        td a:last-child {
+            color: red;
+        }
+
+/* Formulario crear/editar */
+.form-container {
+    width: 500px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+    .form-container h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #0f172a;
+    }
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Sin redimensionamiento manual */
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+form button {
+    background: #0f766e;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    form button:hover {
+        background: #115e59;
+    }
+
+/* Botón volver al listado */
+.btn-volver {
+    background: #e5e7eb;
+    color: #111827;
+    text-decoration: none;
+    text-align: center;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+    .btn-volver:hover {
+        background: #d1d5db;
+    }
