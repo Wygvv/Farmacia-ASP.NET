@@ -1,5 +1,10 @@
 ﻿@model List<Farmacia.Models.Medicamento>
-
+@if (TempData["Mensaje"] != null)
+{
+    <script>
+        alert("@TempData["Mensaje"]");
+    </script>
+}
 @{
     Layout = null;
 }
@@ -81,7 +86,8 @@
 
                         |
 
-                        <a href="/Medicamento/Delete/@item.id">
+                        <a href="/Medicamento/Delete/@item.id"
+                           onclick="return confirm('¿Estás seguro de eliminar este medicamento?')">
                             Eliminar
                         </a>
 

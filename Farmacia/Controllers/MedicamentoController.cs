@@ -65,6 +65,7 @@ namespace Farmacia.Controllers
                 cmd.ExecuteNonQuery();
             }
 
+            TempData["Mensaje"] = "El medicamento fue agregado correctamente.";
             return RedirectToAction("Index");
         }
 
@@ -123,8 +124,10 @@ namespace Farmacia.Controllers
                 cmd.ExecuteNonQuery();
             }
 
+            TempData["Mensaje"] = "El medicamento fue editado correctamente.";
             return RedirectToAction("Index");
         }
+        
 
         // Elimina un medicamento de la BD por id
         public IActionResult Delete(int id)
@@ -139,6 +142,7 @@ namespace Farmacia.Controllers
                 cmd.ExecuteNonQuery();
             }
 
+            TempData["Mensaje"] = "El medicamento fue eliminado correctamente.";
             return RedirectToAction("Index");
         }
     }
